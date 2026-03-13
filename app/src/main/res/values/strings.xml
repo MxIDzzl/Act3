@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ActC2</string>
+    <string name="nombre">nombre</string>
+    <string name="numero">numero</string>
+    <string name="Telefono">Telefono</string>
+    <string name="Correo">Correo\n</string>
+    <string name="password">password</string>
+    <string name="user">user</string>
+    <string name="buscarCorreo">buscarCorreo</string>
+</resources>
